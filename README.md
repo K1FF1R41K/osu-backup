@@ -16,7 +16,7 @@
 
 ## Установка
 
-**Готовый .exe.** Скачай `osu.backup.exe` из раздела [Releases](https://github.com/K1FF1R41K/osu-backup/releases) и запусти. Установка не нужна.
+**Готовый .exe.** Скачай `osu.backup.exe` из раздела [Releases](https://github.com/K1FF1R41K/osu-backup/releases) и запусти. Установка прочих библиотек не нужна.
 
 ### Как пользоваться?
 
